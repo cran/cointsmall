@@ -1,0 +1,16 @@
+ae5ddc1b964f543c38aa77b6cc7fa8ec *DESCRIPTION
+543c51e05b4cecff065a563f9d1bd78f *NAMESPACE
+e3d168f20aa15b41cbf166565adf1816 *NEWS.md
+c8009eac1af9d712cd1c67ee8f2cf91e *R/adf.R
+96750a5f481b810a052195904a450cb0 *R/cointsmall-package.R
+2bb67f592752469e9c7567f017df1d60 *R/cointsmall.R
+af7d0b917ed00393cfd7c0f94f46c23c *R/combined.R
+af8f1a5c63965ca4bb8f531dc9093620 *R/critical_values.R
+635c9b4d4df95001810d349bea2766f7 *README.md
+75d0a007992c60d09f764686e9397c0f *build/partial.rdb
+539fa2b56419d64435cb7641e5291a81 *man/cointsmall-package.Rd
+2de3c639af1efcf285b696b7dee332dd *man/cointsmall.Rd
+1ba5ddc6bbe08719823f12b8e39d4e8d *man/cointsmall_combined.Rd
+ec152de242dfedff475b9192b6b917e3 *man/cointsmall_cv.Rd
+49b33341bf023878c96feeec48dc4304 *tests/testthat.R
+75e6617d6ecb71a9fdb549864dc1192b *tests/testthat/test-cointsmall.R
